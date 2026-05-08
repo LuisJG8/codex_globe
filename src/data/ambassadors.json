@@ -1,0 +1,418 @@
+[
+  {
+    "id": "amb-nyc",
+    "name": "Ava Johnson",
+    "country": "United States",
+    "city": "New York",
+    "role": "AI Product Mentor",
+    "bio": "Helps startup teams ship AI features with stronger user onboarding and safer launch checklists.",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "links": [
+      {
+        "label": "Community",
+        "url": "https://community.openai.com/"
+      }
+    ]
+  },
+  {
+    "id": "amb-sf",
+    "name": "Noah Kim",
+    "country": "United States",
+    "city": "San Francisco",
+    "role": "Developer Advocate",
+    "bio": "Runs practical workshops on building resilient agent workflows and observability loops.",
+    "lat": 37.7749,
+    "lng": -122.4194
+  },
+  {
+    "id": "amb-aus",
+    "name": "Austin Community",
+    "country": "United States",
+    "city": "Austin",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups and hackathons in Austin.",
+    "lat": 30.2672,
+    "lng": -97.7431
+  },
+  {
+    "id": "amb-mia",
+    "name": "Camila Reyes",
+    "country": "United States",
+    "city": "Miami",
+    "role": "Community Programs Lead",
+    "bio": "Organizes local builder events that help teams turn AI prototypes into production pilots.",
+    "lat": 25.7617,
+    "lng": -80.1918
+  },
+  {
+    "id": "amb-tor",
+    "name": "Maya Patel",
+    "country": "Canada",
+    "city": "Toronto",
+    "role": "Education Lead",
+    "bio": "Partners with universities to create hands-on AI curriculum for software teams.",
+    "lat": 43.6532,
+    "lng": -79.3832
+  },
+  {
+    "id": "amb-mex",
+    "name": "Diego Ramos",
+    "country": "Mexico",
+    "city": "Mexico City",
+    "role": "Solution Engineer",
+    "bio": "Supports enterprise prototypes that combine internal data retrieval and multi-step assistants.",
+    "lat": 19.4326,
+    "lng": -99.1332
+  },
+  {
+    "id": "amb-bog",
+    "name": "Sofia Alvarez",
+    "country": "Colombia",
+    "city": "Bogota",
+    "role": "Community Builder",
+    "bio": "Hosts local builder circles focused on practical automation and evaluation habits.",
+    "lat": 4.711,
+    "lng": -74.0721
+  },
+  {
+    "id": "amb-sao",
+    "name": "Lucas Ferreira",
+    "country": "Brazil",
+    "city": "Sao Paulo",
+    "role": "Applied AI Architect",
+    "bio": "Advises product teams on integrating language models with existing platform constraints.",
+    "lat": -23.5505,
+    "lng": -46.6333
+  },
+  {
+    "id": "amb-lon",
+    "name": "Emily Clarke",
+    "country": "United Kingdom",
+    "city": "London",
+    "role": "Startup Coach",
+    "bio": "Guides founders through discovery interviews and iterative prompt design for customer support.",
+    "lat": 51.5072,
+    "lng": -0.1276
+  },
+  {
+    "id": "amb-par",
+    "name": "Theo Martin",
+    "country": "France",
+    "city": "Paris",
+    "role": "AI Systems Consultant",
+    "bio": "Builds robust evaluation harnesses to improve model quality across multilingual experiences.",
+    "lat": 48.8566,
+    "lng": 2.3522
+  },
+  {
+    "id": "amb-ber",
+    "name": "Lea Schneider",
+    "country": "Germany",
+    "city": "Berlin",
+    "role": "Platform Engineer",
+    "bio": "Specializes in fast, reliable inference pipelines and guarded production rollouts.",
+    "lat": 52.52,
+    "lng": 13.405
+  },
+  {
+    "id": "amb-lag",
+    "name": "Chioma Okafor",
+    "country": "Nigeria",
+    "city": "Lagos",
+    "role": "Technical Facilitator",
+    "bio": "Leads training cohorts focused on AI tooling adoption across growing engineering teams.",
+    "lat": 6.5244,
+    "lng": 3.3792
+  },
+  {
+    "id": "amb-nai",
+    "name": "David Mwangi",
+    "country": "Kenya",
+    "city": "Nairobi",
+    "role": "Developer Community Lead",
+    "bio": "Helps teams design voice and chat assistants for local language and support workflows.",
+    "lat": -1.2921,
+    "lng": 36.8219
+  },
+  {
+    "id": "amb-cpt",
+    "name": "Amara Jacobs",
+    "country": "South Africa",
+    "city": "Cape Town",
+    "role": "AI Program Manager",
+    "bio": "Coordinates public learning tracks that convert prototypes into measurable production wins.",
+    "lat": -33.9249,
+    "lng": 18.4241
+  },
+  {
+    "id": "amb-dxb",
+    "name": "Omar Haddad",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "role": "Enterprise Advisor",
+    "bio": "Supports regulated teams in adopting AI assistants with clear governance controls.",
+    "lat": 25.2048,
+    "lng": 55.2708
+  },
+  {
+    "id": "amb-del",
+    "name": "Riya Sharma",
+    "country": "India",
+    "city": "New Delhi",
+    "role": "Developer Relations",
+    "bio": "Runs practical office hours on prompt engineering, tooling, and iterative QA.",
+    "lat": 28.6139,
+    "lng": 77.209
+  },
+  {
+    "id": "amb-bom",
+    "name": "Arjun Mehta",
+    "country": "India",
+    "city": "Mumbai",
+    "role": "Integration Specialist",
+    "bio": "Works with SaaS teams to design high-uptime AI assistants for account operations.",
+    "lat": 19.076,
+    "lng": 72.8777
+  },
+  {
+    "id": "amb-sgp",
+    "name": "Grace Tan",
+    "country": "Singapore",
+    "city": "Singapore",
+    "role": "Solutions Partner",
+    "bio": "Builds scalable developer enablement programs around AI-native product workflows.",
+    "lat": 1.3521,
+    "lng": 103.8198
+  },
+  {
+    "id": "amb-bkk",
+    "name": "Niran Chai",
+    "country": "Thailand",
+    "city": "Bangkok",
+    "role": "Implementation Consultant",
+    "bio": "Helps product teams reduce launch friction with structured testing and rollout coaching.",
+    "lat": 13.7563,
+    "lng": 100.5018
+  },
+  {
+    "id": "amb-tok",
+    "name": "Haruka Sato",
+    "country": "Japan",
+    "city": "Tokyo",
+    "role": "AI Developer Mentor",
+    "bio": "Supports teams building multilingual assistants and quality evaluation loops.",
+    "lat": 35.6762,
+    "lng": 139.6503
+  },
+  {
+    "id": "amb-seo",
+    "name": "Jin Park",
+    "country": "South Korea",
+    "city": "Seoul",
+    "role": "Applied Research Liaison",
+    "bio": "Bridges product and research teams to rapidly validate new AI interaction patterns.",
+    "lat": 37.5665,
+    "lng": 126.978
+  },
+  {
+    "id": "amb-syd",
+    "name": "Isla Bennett",
+    "country": "Australia",
+    "city": "Sydney",
+    "role": "Product Strategist",
+    "bio": "Advises growth teams on embedding assistants into customer journeys without sacrificing trust.",
+    "lat": -33.8688,
+    "lng": 151.2093
+  },
+  {
+    "id": "amb-akl",
+    "name": "Liam Te Rangi",
+    "country": "New Zealand",
+    "city": "Auckland",
+    "role": "Community Organizer",
+    "bio": "Hosts maker meetups that turn ideas into shipped AI tools for local businesses.",
+    "lat": -36.8485,
+    "lng": 174.7633
+  },
+  {
+    "id": "amb-evt-ho-chi-minh-city",
+    "name": "Ho Chi Minh City Community",
+    "country": "Vietnam",
+    "city": "Ho Chi Minh City",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Ho Chi Minh City.",
+    "lat": 10.8231,
+    "lng": 106.6297
+  },
+  {
+    "id": "amb-evt-manila",
+    "name": "Manila Community",
+    "country": "Philippines",
+    "city": "Manila",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Manila.",
+    "lat": 14.5995,
+    "lng": 120.9842
+  },
+  {
+    "id": "amb-evt-los-angeles",
+    "name": "Los Angeles Community",
+    "country": "United States",
+    "city": "Los Angeles",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Los Angeles.",
+    "lat": 34.0522,
+    "lng": -118.2437
+  },
+  {
+    "id": "amb-evt-vancouver",
+    "name": "Vancouver Community",
+    "country": "Canada",
+    "city": "Vancouver",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Vancouver.",
+    "lat": 49.2827,
+    "lng": -123.1207
+  },
+  {
+    "id": "amb-evt-montreal",
+    "name": "Montreal Community",
+    "country": "Canada",
+    "city": "Montreal",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Montreal.",
+    "lat": 45.5017,
+    "lng": -73.5673
+  },
+  {
+    "id": "amb-evt-lisbon",
+    "name": "Lisbon Community",
+    "country": "Portugal",
+    "city": "Lisbon",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Lisbon.",
+    "lat": 38.7223,
+    "lng": -9.1393
+  },
+  {
+    "id": "amb-evt-rio-de-janeiro",
+    "name": "Rio de Janeiro Community",
+    "country": "Brazil",
+    "city": "Rio de Janeiro",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Rio de Janeiro.",
+    "lat": -22.9068,
+    "lng": -43.1729
+  },
+  {
+    "id": "amb-evt-munich",
+    "name": "Munich Community",
+    "country": "Germany",
+    "city": "Munich",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Munich.",
+    "lat": 48.1374,
+    "lng": 11.5755
+  },
+  {
+    "id": "amb-evt-dhaka",
+    "name": "Dhaka Community",
+    "country": "Bangladesh",
+    "city": "Dhaka",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Dhaka.",
+    "lat": 23.8103,
+    "lng": 90.4125
+  },
+  {
+    "id": "amb-evt-goppingen",
+    "name": "Göppingen Community",
+    "country": "Germany",
+    "city": "Göppingen",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Göppingen.",
+    "lat": 48.7031,
+    "lng": 9.6512
+  },
+  {
+    "id": "amb-evt-madrid",
+    "name": "Madrid Community",
+    "country": "Spain",
+    "city": "Madrid",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Madrid.",
+    "lat": 40.4168,
+    "lng": -3.7038
+  },
+  {
+    "id": "amb-evt-osaka",
+    "name": "Osaka Community",
+    "country": "Japan",
+    "city": "Osaka",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Osaka.",
+    "lat": 34.6937,
+    "lng": 135.5023
+  },
+  {
+    "id": "amb-evt-manta",
+    "name": "Manta Community",
+    "country": "Ecuador",
+    "city": "Manta",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Manta.",
+    "lat": -0.9677,
+    "lng": -80.7089
+  },
+  {
+    "id": "amb-evt-bengaluru",
+    "name": "Bengaluru Community",
+    "country": "India",
+    "city": "Bengaluru",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Bengaluru.",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "id": "amb-evt-busan",
+    "name": "Busan Community",
+    "country": "South Korea",
+    "city": "Busan",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Busan.",
+    "lat": 35.1796,
+    "lng": 129.0756
+  },
+  {
+    "id": "amb-evt-san-salvador",
+    "name": "San Salvador Community",
+    "country": "El Salvador",
+    "city": "San Salvador",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in San Salvador.",
+    "lat": 13.6929,
+    "lng": -89.2182
+  },
+  {
+    "id": "amb-evt-taipei",
+    "name": "Taipei Community",
+    "country": "Taiwan",
+    "city": "Taipei",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Taipei.",
+    "lat": 25.033,
+    "lng": 121.5654
+  },
+  {
+    "id": "amb-evt-jakarta",
+    "name": "Jakarta Community",
+    "country": "Indonesia",
+    "city": "Jakarta",
+    "role": "Community Meetup Hub",
+    "bio": "Tracks upcoming OpenAI community meetups in Jakarta.",
+    "lat": -6.2088,
+    "lng": 106.8456
+  }
+]

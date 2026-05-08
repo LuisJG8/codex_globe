@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive Three.js ambassador globe with performant marker selection."
+    />
+    <title>Codex Ambassador Globe</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="globe-canvas" aria-label="Interactive globe" role="img"></canvas>
+      <aside id="info-panel" class="info-panel" aria-live="polite" aria-hidden="true">
+        <button id="panel-close" class="panel-close" type="button" aria-label="Close details">×</button>
+        <div id="panel-content" class="panel-content">
+          <p class="eyebrow">Codex Ambassadors</p>
+          <h2 class="panel-title">Click a location</h2>
+          <p class="panel-body">
+            Explore the globe and click a marker to see ambassador details.
+          </p>
+        </div>
+      </aside>
+      <div class="hud">
+        <p class="hud-title">Codex Ambassador Globe</p>
+        <p class="hud-subtitle">Click a glowing point to meet an ambassador.</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

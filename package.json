@@ -1,0 +1,31 @@
+{
+  "name": "codex-ambassador-globe",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "video:studio": "remotion studio src/remotion/index.tsx",
+    "video:render": "node scripts/render-codex-video.mjs",
+    "video:render:remotion": "remotion render src/remotion/index.tsx CodexPresentation out/codex-presentation.mp4",
+    "video:still": "remotion still src/remotion/index.tsx CodexPresentation out/codex-presentation-frame.png --frame=45"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.457",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.457",
+    "three": "^0.177.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.177.0",
+    "sharp": "^0.34.5",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}

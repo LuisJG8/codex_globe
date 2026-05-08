@@ -1,0 +1,308 @@
+[
+  {
+    "id": "evt-2026-05-08-austin-hackathon",
+    "title": "Community Hackathon — Austin",
+    "city": "Austin",
+    "country": "United States",
+    "venue": "Hosted by Raghu Subramanian",
+    "startsAt": "2026-05-08T18:00:00Z",
+    "url": "https://luma.com/aitx-codex-hackathon?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-08-singapore-hackathon",
+    "title": "Community Hackathon — Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "venue": "Hosted by GoodHub",
+    "startsAt": "2026-05-08T18:00:00Z",
+    "url": "https://hack.goodhubsea.org/"
+  },
+  {
+    "id": "evt-2026-05-08-tokyo-meetup",
+    "title": "Community Meetup — Tokyo",
+    "city": "Tokyo",
+    "country": "Japan",
+    "venue": "Hosted by @nukonuko",
+    "startsAt": "2026-05-08T18:00:00Z",
+    "url": "https://luma.com/3bzze6iy?tk=iGvLmO&utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-09-hcm-meetup",
+    "title": "Community Meetup — Ho Chi Minh City",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "venue": "Hosted by An Nguyen and Son Le",
+    "startsAt": "2026-05-09T18:00:00Z",
+    "url": "https://luma.com/tle9bvfw?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-09-manila-meetup",
+    "title": "Community Meetup — Manila",
+    "city": "Manila",
+    "country": "Philippines",
+    "venue": "Hosted by David Marquez",
+    "startsAt": "2026-05-09T18:00:00Z",
+    "url": "https://luma.com/6hjzekpj?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-09-singapore-hackathon-2",
+    "title": "Community Hackathon — Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "venue": "Hosted by Agrim Singh",
+    "startsAt": "2026-05-09T18:00:00Z",
+    "url": "https://luma.com/aie-hack?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-11-la-meetup",
+    "title": "Community Meetup — Los Angeles",
+    "city": "Los Angeles",
+    "country": "United States",
+    "venue": "Hosted by Tyler Xiao and Lu Zhang",
+    "startsAt": "2026-05-11T18:00:00Z",
+    "url": "https://luma.com/8zleffqj?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-11-singapore-meetup",
+    "title": "Community Meetup — Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "venue": "Hosted by Gabriel Chua, Lorong AI, and Yong Quan Tan",
+    "startsAt": "2026-05-11T18:00:00Z",
+    "url": "https://luma.com/pbk5bb32?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-12-vancouver-meetup",
+    "title": "Community Meetup — Vancouver",
+    "city": "Vancouver",
+    "country": "Canada",
+    "venue": "Hosted by Kai Simpson-Sigurdson and Sigrid Jin",
+    "startsAt": "2026-05-12T18:00:00Z",
+    "url": "https://luma.com/eupu7c2w?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-13-montreal-meetup",
+    "title": "Community Meetup — Montreal",
+    "city": "Montreal",
+    "country": "Canada",
+    "venue": "Hosted by Jhin Lee",
+    "startsAt": "2026-05-13T18:00:00Z",
+    "url": "https://luma.com/9y3rrcic?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-13-singapore-meetup-2",
+    "title": "Community Meetup — Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "venue": "Hosted by Gabriel Chua and Lorong AI",
+    "startsAt": "2026-05-13T18:00:00Z",
+    "url": "https://luma.com/pbk5bb32?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-14-lisbon-meetup",
+    "title": "Community Meetup — Lisbon",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "venue": "Hosted by Elliot Garreffa",
+    "startsAt": "2026-05-14T18:00:00Z",
+    "url": "https://luma.com/codex-lisbon?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-14-sf-meetup",
+    "title": "Community Meetup — San Francisco",
+    "city": "San Francisco",
+    "country": "United States",
+    "venue": "Hosted by Tatiana",
+    "startsAt": "2026-05-14T18:00:00Z",
+    "url": "https://luma.com/r9afqgz4?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-15-hcm-meetup-2",
+    "title": "Community Meetup — Ho Chi Minh City",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "venue": "Hosted by Son Le",
+    "startsAt": "2026-05-15T18:00:00Z",
+    "url": "https://luma.com/9d2wci69?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-16-rio-meetup",
+    "title": "Community Meetup — Rio de Janeiro",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "venue": "Hosted by Glaucia de Souza Lemos",
+    "startsAt": "2026-05-16T18:00:00Z",
+    "url": "https://luma.com/1fzq5u6f?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-16-seoul-meetup",
+    "title": "Community Meetup — Seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "venue": "Hosted by Woojun Jung and Juno Kang",
+    "startsAt": "2026-05-16T18:00:00Z",
+    "url": "https://luma.com/nlvl7fww?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-17-la-meetup-2",
+    "title": "Community Meetup — Los Angeles",
+    "city": "Los Angeles",
+    "country": "United States",
+    "venue": "Hosted by Sundays organizers and Tyler Xiao",
+    "startsAt": "2026-05-17T18:00:00Z",
+    "url": "https://luma.com/yvvbtj4y?tk=PTtAG0&utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-18-munich-meetup",
+    "title": "Community Meetup — Munich",
+    "city": "Munich",
+    "country": "Germany",
+    "venue": "Hosted by Muhtasham Oblokulov",
+    "startsAt": "2026-05-18T18:00:00Z",
+    "url": "https://luma.com/mlwz2l3r?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-19-dhaka-meetup",
+    "title": "Community Meetup — Dhaka",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "venue": "Hosted by Shahriyar Al Mustakim Mitul",
+    "startsAt": "2026-05-19T18:00:00Z",
+    "url": "https://luma.com/c1kuwfio?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-20-goppingen-meetup",
+    "title": "Community Meetup — Göppingen",
+    "city": "Göppingen",
+    "country": "Germany",
+    "venue": "Hosted by David Finsterwalder",
+    "startsAt": "2026-05-20T18:00:00Z",
+    "url": "https://luma.com/m76z8gmd?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-26-sf-hackathon",
+    "title": "Community Hackathon — San Francisco",
+    "city": "San Francisco",
+    "country": "United States",
+    "venue": "Hosted by Tatiana",
+    "startsAt": "2026-05-26T18:00:00Z",
+    "url": "https://luma.com/7025i1j5?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-26-sao-paulo-meetup",
+    "title": "Community Meetup — São Paulo",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "venue": "Hosted by Glaucia Lemos",
+    "startsAt": "2026-05-26T18:00:00Z",
+    "url": "https://luma.com/56vdjyl6?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-27-madrid-meetup",
+    "title": "Community Meetup — Madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "venue": "Hosted by Miguel Guerrero",
+    "startsAt": "2026-05-27T18:00:00Z",
+    "url": "https://luma.com/rogslfzp?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-27-osaka-meetup",
+    "title": "Community Meetup — Osaka",
+    "city": "Osaka",
+    "country": "Japan",
+    "venue": "Hosted by Asahi and Kuu (Kume Fumiya)",
+    "startsAt": "2026-05-27T18:00:00Z",
+    "url": "https://aiau.connpass.com/event/390293/"
+  },
+  {
+    "id": "evt-2026-05-28-manta-meetup",
+    "title": "Community Meetup — Manta",
+    "city": "Manta",
+    "country": "Ecuador",
+    "venue": "Hosted by Israel Julio Gomez",
+    "startsAt": "2026-05-28T18:00:00Z",
+    "url": "https://luma.com/xg6iupq7?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-30-bengaluru-meetup",
+    "title": "Community Meetup — Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "venue": "Hosted by Yashraj Nayak and Mayank Raj",
+    "startsAt": "2026-05-30T18:00:00Z",
+    "url": "https://luma.com/et2vqkx1?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-30-busan-meetup",
+    "title": "Community Meetup — Busan",
+    "city": "Busan",
+    "country": "South Korea",
+    "venue": "Hosted by Sigrid Jin and Goobong Jeong",
+    "startsAt": "2026-05-30T18:00:00Z",
+    "url": "https://luma.com/luuilxvp?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-30-san-salvador-meetup",
+    "title": "Community Meetup — San Salvador",
+    "city": "San Salvador",
+    "country": "El Salvador",
+    "venue": "Hosted by Walter",
+    "startsAt": "2026-05-30T18:00:00Z",
+    "url": "https://luma.com/9r3j7rj7?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-05-31-mumbai-meetup",
+    "title": "Community Meetup — Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "venue": "Hosted by Yogesh Singh",
+    "startsAt": "2026-05-31T18:00:00Z",
+    "url": "https://luma.com/ei9ezhrd?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-06-03-dhaka-meetup",
+    "title": "Community Meetup — Dhaka",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "venue": "Hosted by Shahriyar Al Mustakim Mitul",
+    "startsAt": "2026-06-03T18:00:00Z",
+    "url": "https://luma.com/dw2tuyv1?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-06-03-taipei-meetup",
+    "title": "Community Meetup — Taipei",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "venue": "Hosted by Jane Chao",
+    "startsAt": "2026-06-03T18:00:00Z",
+    "url": "https://luma.com/boqdd2n2?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-06-10-dhaka-meetup",
+    "title": "Community Meetup — Dhaka",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "venue": "Hosted by Shahriyar Al Mustakim Mitul",
+    "startsAt": "2026-06-10T18:00:00Z",
+    "url": "https://luma.com/ea14swl5?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-06-13-jakarta-meetup",
+    "title": "Community Meetup — Jakarta",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "venue": "Hosted by Naufaldi Rafif Satriya",
+    "startsAt": "2026-06-13T18:00:00Z",
+    "url": "https://luma.com/1gtp0tux?utm_source=oaidevs"
+  },
+  {
+    "id": "evt-2026-07-11-dhaka-meetup",
+    "title": "Community Meetup — Dhaka",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "venue": "Hosted by Shahriyar Al Mustakim Mitul",
+    "startsAt": "2026-07-11T18:00:00Z",
+    "url": "https://luma.com/12x87uyh?utm_source=oaidevs"
+  }
+]
